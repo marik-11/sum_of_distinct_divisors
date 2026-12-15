@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "If you use this work in your research, please cite the associated manuscript."
+title: "Sums of distinct divisors: practical components, multiscale renewals and interval densities in Erdős problem 859"
+authors:
+  - family-names: Kim
+    given-names: Mark
+version: "2026-12-15"
+type: software
