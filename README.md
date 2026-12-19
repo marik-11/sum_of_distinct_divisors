@@ -1,6 +1,6 @@
 # Sums of distinct divisors: practical components, multiscale renewals and interval densities in Erdős problem 859
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25222149.svg)](https://doi.org/10.5281/zenodo.25222149) ![Hexagon](https://img.shields.io/badge/Hexagon-2612.04026-%23006F73)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25222149.svg)](https://doi.org/10.5281/zenodo.25222149) [![Hexagon](https://img.shields.io/badge/Hexagon-2612.04026-%23006F73)](https://hexagonmath.org/2612.04026)
 
 This repository contains the Python and C++ implementations, rational certificates, and computational data accompanying the paper:
 
